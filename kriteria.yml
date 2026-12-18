@@ -1,0 +1,51 @@
+# Kritéria hlídače pracovních nabídek
+# Úpravou tohoto souboru změníš, co hlídač hledá. Změna se projeví při dalším běhu.
+
+# Slova, která hlídač zadává do vyhledávání na Jobs.cz a Prace.cz (v Praze).
+dotazy:
+  - editor
+  - redaktor
+  - obsahový specialista
+  - content specialist
+  - mediální poradce
+  - mediální expert
+  - politický marketing
+  - public affairs
+
+# Pozice, které hlídač pozná podle názvu nabídky.
+# Vzory jsou regulární výrazy, porovnávají se s názvem BEZ diakritiky a malými písmeny.
+pozice:
+  Editor:
+    - '\beditor'
+    - '\beditac'
+  Redaktor:
+    - '\bredakt'
+    - '\bnovinar'
+    - '\bzpravodaj'
+  Obsahový specialista:
+    - 'obsahov\w*\s+(specialist|manaz|strateg|tvur|marketing)'
+    - 'content\s+(specialist|manager|editor|strateg|writer|creator|marketing|lead)'
+    - '\bcopywrit'
+  Mediální poradce / expert:
+    - 'medialni\w*\s+(porad|expert|specialist|analyt|konzultant)'
+    - 'media\s+(consultant|advisor|adviser|expert|relations|specialist)'
+    - '\bpr\s+(specialist|manaz|konzultant|poradce|manager|consultant)'
+    - '(specialist\w*|manazer\w*|konzultant\w*)\s+(pr|pro\s+(media|styk\s+s\s+medii|vztahy\s+s\s+medii))\b'
+    - 'tiskov\w*\s+(mluvc|odbor|oddel)'
+    - '\bmluvc'
+  Politický marketing:
+    - 'politick\w*\s+(marketing|kampan|komunikac)'
+    - 'political\s+(marketing|campaign|communication)'
+    - 'volebni\w*\s+kampan'
+    - 'public\s+affairs'
+
+# Místo výkonu práce (porovnává se bez diakritiky).
+lokalita:
+  - praha
+  - prague
+
+# Nabídky Úřadu práce s těmito kódy profese CZ-ISCO se berou vždy
+# (2642 = novináři a redaktoři, 2432 = specialisté pro styk s veřejností).
+isco_vzdy:
+  - '2642'
+  - '2432'

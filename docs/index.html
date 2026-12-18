@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hlídač pracovních nabídek</title>
+<style>
+  :root{--bg:#f6f4ef;--card:#fff;--ink:#1c1b19;--mute:#6d6a63;--line:#e3dfd6;--acc:#b4361f;--new:#1f6f4a;--chip:#ece8df}
+  @media (prefers-color-scheme:dark){:root{--bg:#161514;--card:#201f1d;--ink:#ece9e3;--mute:#9a968d;--line:#34322e;--acc:#e0694f;--new:#5fc08e;--chip:#2b2a27}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  header{padding:22px 16px 8px;max-width:860px;margin:auto}
+  h1{font:700 1.55rem/1.15 Georgia,"Times New Roman",serif;margin:0 0 4px}
+  .sub{color:var(--mute);font-size:.88rem}
+  .tools{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px}
+  .tools>div{max-width:860px;margin:auto;display:flex;flex-direction:column;gap:8px}
+  input[type=search]{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:1rem}
+  .row{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+  .row::-webkit-scrollbar{display:none}
+  button.chip{flex:none;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:.85rem;cursor:pointer;white-space:nowrap}
+  button.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  main{max-width:860px;margin:auto;padding:8px 16px 40px}
+  .count{color:var(--mute);font-size:.85rem;margin:8px 2px}
+  .day{font:600 .8rem/1 system-ui;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:20px 2px 8px}
+  a.job{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+  a.job:hover{border-color:var(--mute)}
+  a.job.gone{opacity:.5}
+  .t{font-weight:650;font-size:1.02rem}
+  .m{color:var(--mute);font-size:.86rem;margin-top:3px}
+  .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+  .tag{font-size:.72rem;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--mute)}
+  .tag.src{color:var(--acc)}
+  .tag.nw{background:var(--new);color:#fff}
+  .empty{padding:40px 0;text-align:center;color:var(--mute)}
+  footer{max-width:860px;margin:auto;padding:0 16px 30px;color:var(--mute);font-size:.8rem}
+  footer .bad{color:var(--acc)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Hlídač pracovních nabídek</h1>
+  <div class="sub" id="sub">Načítám…</div>
+</header>
+<div class="tools"><div>
+  <input type="search" id="q" placeholder="Hledat v názvu, firmě…" autocomplete="off">
+  <div class="row" id="flags"></div>
+  <div class="row" id="cats"></div>
+  <div class="row" id="srcs"></div>
+</div></div>
+<main id="list"><div class="empty">Načítám nabídky…</div></main>
+<footer id="foot"></footer>
+<script>
+const st = {q:"", cat:null, src:null, onlyNew:false, gone:false};
+let DB = null, lastVisit = null;
+try {
+  lastVisit = sessionStorage.getItem("hp_ref");
+  if (lastVisit === null) { lastVisit = localStorage.getItem("hp_lastVisit") || ""; sessionStorage.setItem("hp_ref", lastVisit); }
+  lastVisit = lastVisit || null;
+} catch(e) {}
+const fmtD = d => new Date(d).toLocaleDateString("cs-CZ",{weekday:"long",day:"numeric",month:"long"});
+const fmtT = d => new Date(d).toLocaleString("cs-CZ",{day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit"});
+const norm = s => (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const esc = s => (s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function chip(label, pressed, onclick){
+  const b=document.createElement("button");b.className="chip";b.textContent=label;
+  b.setAttribute("aria-pressed",pressed?"true":"false");b.onclick=onclick;return b;
+}
+function renderChips(){
+  const all=Object.values(DB.nabidky);
+  const flags=document.getElementById("flags");flags.innerHTML="";
+  const nNew=all.filter(isNew).length;
+  flags.append(chip(`Jen nové (${nNew})`,st.onlyNew,()=>{st.onlyNew=!st.onlyNew;draw()}));
+  flags.append(chip("Ukázat i stažené",st.gone,()=>{st.gone=!st.gone;draw()}));
+  const cats=document.getElementById("cats");cats.innerHTML="";
+  cats.append(chip("Všechny pozice",!st.cat,()=>{st.cat=null;draw()}));
+  const cs=[...new Set(all.flatMap(n=>n.kategorie||[]))];
+  for(const c of cs) cats.append(chip(c,st.cat===c,()=>{st.cat=st.cat===c?null:c;draw()}));
+  const srcs=document.getElementById("srcs");srcs.innerHTML="";
+  srcs.append(chip("Všechny zdroje",!st.src,()=>{st.src=null;draw()}));
+  for(const s of Object.keys(DB.zdroje||{})) srcs.append(chip(s,st.src===s,()=>{st.src=st.src===s?null:s;draw()}));
+}
+function isNew(n){
+  if(!n.aktivni) return false;
+  const ref = lastVisit || new Date(Date.now()-2*864e5).toISOString();
+  return n.poprve > ref;
+}
+function draw(){
+  renderChips();
+  const q=norm(st.q);
+  let rows=Object.values(DB.nabidky).filter(n=>
+    (st.gone||n.aktivni) && (!st.onlyNew||isNew(n)) &&
+    (!st.cat||(n.kategorie||[]).includes(st.cat)) && (!st.src||(n.zdroje||[n.zdroj]).includes(st.src)) &&
+    (!q||norm(n.titul+" "+n.firma+" "+n.lokalita+" "+(n.popis||"")).includes(q)));
+  rows.sort((a,b)=>b.poprve.localeCompare(a.poprve)||a.titul.localeCompare(b.titul,"cs"));
+  const L=document.getElementById("list");
+  if(!rows.length){L.innerHTML='<div class="empty">Žádná nabídka neodpovídá filtru.</div>';return}
+  let html=`<div class="count">${rows.length} ${rows.length===1?"nabídka":rows.length<5?"nabídky":"nabídek"}</div>`, day="";
+  for(const n of rows){
+    const d=fmtD(n.poprve);
+    if(d!==day){day=d;html+=`<div class="day">Nalezeno ${d}</div>`}
+    html+=`<a class="job${n.aktivni?"":" gone"}" href="${esc(n.url)}" target="_blank" rel="noopener">
+      <div class="t">${esc(n.titul)}</div>
+      <div class="m">${esc([n.firma,n.lokalita,n.mzda].filter(Boolean).join(" · "))}</div>
+      <div class="tags">${isNew(n)?'<span class="tag nw">nové</span>':""}${n.aktivni?"":'<span class="tag">stažená</span>'}
+      <span class="tag src">${esc(n.zdroj)}</span>${(n.kategorie||[]).map(c=>`<span class="tag">${esc(c)}</span>`).join("")}</div></a>`;
+  }
+  L.innerHTML=html;
+}
+function foot(){
+  const z=DB.zdroje||{};
+  document.getElementById("foot").innerHTML="Poslední kontrola: "+fmtT(DB.aktualizace)+"<br>"+
+    Object.entries(z).map(([k,v])=>v.ok?`${esc(k)}: prohledáno ${v.prohledano}, vybráno ${v.vybrano}`:
+      `<span class="bad">${esc(k)}: nedostupné (${esc(v.chyba)})</span>`).join("<br>");
+}
+fetch("nabidky.json?"+Date.now()).then(r=>r.json()).then(db=>{
+  DB=db;
+  const act=Object.values(db.nabidky).filter(n=>n.aktivni).length;
+  document.getElementById("sub").textContent=`${act} aktuálních nabídek · Jobs.cz, Prace.cz, StartupJobs, Úřad práce · Praha`;
+  draw();foot();
+  try{ localStorage.setItem("hp_lastVisit", db.aktualizace); }catch(e){}
+}).catch(e=>{document.getElementById("list").innerHTML='<div class="empty">Data se nepodařilo načíst. První běh hlídače možná ještě neproběhl.</div>'});
+document.getElementById("q").addEventListener("input",e=>{st.q=e.target.value;draw()});
+</script>
+</body>
+</html>
