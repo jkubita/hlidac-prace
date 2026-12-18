@@ -208,6 +208,8 @@ def main():
     nab = db["nabidky"]
     ted = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
     stav = {}
+    otisky = {norm(r["titul"]) + "|" + norm(r["firma"])[:25]: key
+               for key, r in nab.items() if r.get("aktivni")}
     videno = {}  # klíč -> množina zdrojů, které nabídku v tomto běhu viděly
     for jm, fn in ZDROJE.items():
         try:
@@ -227,6 +229,9 @@ def main():
                 if vse[key].get("_popis"):
                     rec["popis"] = vse[key]["_popis"]
                 rec["kategorie"] = kat
+                # stejná nabídka na Jobs.cz i Prace.cz má jiné ID – sloučit podle názvu a firmy
+                otisk = norm(rec["titul"]) + "|" + norm(rec["firma"])[:25]
+                key = otisky.setdefault(otisk, key)
                 old = nab.get(key)
                 if old:
                     old.update(rec)

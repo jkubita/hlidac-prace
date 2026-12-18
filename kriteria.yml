@@ -28,11 +28,10 @@ pozice:
     - '\bcopywrit'
   Mediální poradce / expert:
     - 'medialni\w*\s+(porad|expert|specialist|analyt|konzultant)'
-    - 'media\s+(consultant|advisor|adviser|expert|relations|specialist)'
+    - '(?<!social )media\s+(consultant|advisor|adviser|expert|relations|specialist)'
     - '\bpr\s+(specialist|manaz|konzultant|poradce|manager|consultant)'
     - '(specialist\w*|manazer\w*|konzultant\w*)\s+(pr|pro\s+(media|styk\s+s\s+medii|vztahy\s+s\s+medii))\b'
     - 'tiskov\w*\s+(mluvc|odbor|oddel)'
-    - '\bmluvc'
   Politický marketing:
     - 'politick\w*\s+(marketing|kampan|komunikac)'
     - 'political\s+(marketing|campaign|communication)'
