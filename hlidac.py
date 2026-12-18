@@ -177,7 +177,7 @@ def mpsv(k):
             "lokalita": "Praha",
             "mzda": mzda,
             "url": v.get("urlAdresa") or
-                   f"https://www.uradprace.cz/web/cz/vyhledani-volneho-mista#/volne-misto-detail/{v['portalId']}",
+                   f"https://up.gov.cz/volna-mista-v-cr#/volna-mista-detail/{v['portalId']}",
             "_isco": kod,
             "_popis": clean(((v.get("upresnujiciInformace") or {}).get("cs")) or "")[:400],
         }
