@@ -1,5 +1,5 @@
 {
- "aktualizace": "2026-12-22T12:43:49+00:00",
+ "aktualizace": "2026-12-22T21:58:53+00:00",
  "kategorie": [
   "Editor",
   "Redaktor",
@@ -16,7 +16,7 @@
    ],
    "lokalita": "Praha",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Content Development Excellence Specialist (Copywriter)",
    "url": "https://www.prace.cz/nabidka/cda1b68b-cd56-43d1-88aa-250f1491624e/",
@@ -34,7 +34,7 @@
    ],
    "lokalita": "Praha-Letňany",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Specialista PR",
    "url": "https://www.prace.cz/nabidka/56d98278-ec56-4b67-a413-6d838cbad200/",
@@ -52,7 +52,7 @@
    ],
    "lokalita": "Praha-Nové Město",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Redaktor/ka digitálního obsahu pro témata humanitární pomoci v zahraničí a mim. událostí",
    "url": "https://www.prace.cz/nabidka/d68f35bc-431f-4858-b256-d63027acf43f/",
@@ -70,7 +70,7 @@
    ],
    "lokalita": "Praha-Smíchov",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Redaktor domácího zpravodajství sekce iDNES.cz",
    "url": "https://mafra.jobs.cz/pd/2000976280?originJobAdUuid=317aae3d-02f3-4b7f-baa4-e77c2c3f12a6&rps=2077",
@@ -88,7 +88,7 @@
    ],
    "lokalita": "Praha-Smíchov",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "SEO editor pro iDNES.cz",
    "url": "https://mafra.jobs.cz/pd/2001576466?originJobAdUuid=f29c0e62-94cd-42e6-ad8f-2ad78e15b378&rps=2077",
@@ -106,7 +106,7 @@
    ],
    "lokalita": "Praha-Nové Město",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Web editor/ka & koordinátor/ka podcastu ChariTALK",
    "url": "https://www.prace.cz/nabidka/184e6eea-3ed7-435a-9fea-81def8886984/",
@@ -122,12 +122,12 @@
    "kategorie": [
     "Obsahový specialista"
    ],
-   "lokalita": "Praha – Karlín",
+   "lokalita": "Praha-Karlín",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Digital & Content Specialist – Investiční Marketing",
-   "url": "https://www.jobs.cz/rpd/2001554236/",
+   "url": "https://beta.jobs.cz/nabidka/1f096e69-6f00-49fa-b0c5-c0da62146b24/",
    "zdroj": "Jobs.cz",
    "zdroje": [
     "Jobs.cz"
@@ -139,12 +139,12 @@
    "kategorie": [
     "Mediální poradce / expert"
    ],
-   "lokalita": "Praha – Staré Město",
+   "lokalita": "Praha-Staré Město",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-21T12:59:44+00:00",
    "titul": "Senior PR Manager pro Brand&Lifestyle | Seesame Communication Experts, s.r.o.",
-   "url": "https://www.jobs.cz/rpd/2001410362/",
+   "url": "https://beta.jobs.cz/nabidka/f3c62474-dffe-485d-a122-6faf590da812/",
    "zdroj": "Jobs.cz",
    "zdroje": [
     "Jobs.cz"
@@ -168,7 +168,7 @@
    ]
   },
   "alma:2001555411": {
-   "aktivni": true,
+   "aktivni": false,
    "firma": "EUPHORIA s.r.o.",
    "kategorie": [
     "Obsahový specialista"
@@ -185,7 +185,7 @@
    ]
   },
   "alma:2001576166": {
-   "aktivni": true,
+   "aktivni": false,
    "firma": "AHK Services s.r.o.",
    "kategorie": [
     "Redaktor"
@@ -202,7 +202,7 @@
    ]
   },
   "alma:2001588326": {
-   "aktivni": true,
+   "aktivni": false,
    "firma": "BRAINMARKET s.r.o.",
    "kategorie": [
     "Obsahový specialista"
@@ -224,12 +224,12 @@
    "kategorie": [
     "Obsahový specialista"
    ],
-   "lokalita": "Praha – Nové Město",
+   "lokalita": "Praha-Nové Město",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-21T12:59:44+00:00",
    "titul": "Junior Content Specialist s UX (E-commerce Dr. Max)",
-   "url": "https://www.jobs.cz/rpd/2001601871/",
+   "url": "https://beta.jobs.cz/firma/3f1dzp-dr-max/nabidka/efd78040-d8bf-4b2c-9f0e-0e9fd66ccb44/",
    "zdroj": "Jobs.cz",
    "zdroje": [
     "Jobs.cz"
@@ -243,7 +243,7 @@
    ],
    "lokalita": "Praha-Karlín",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-21T12:59:44+00:00",
    "titul": "Influencer and Content Specialist",
    "url": "https://www.prace.cz/nabidka/2cdebd28-5ddd-4202-9bd4-df553db4f2e2/",
@@ -261,7 +261,7 @@
    ],
    "lokalita": "Praha-Smíchov",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Social Media Editor / Editorka pro iDNES.cz",
    "url": "https://mafra.jobs.cz/pd/2001594601?originJobAdUuid=fa75707a-2b99-418a-b8b5-94d3a48e0159&rps=2077",
@@ -277,12 +277,12 @@
    "kategorie": [
     "Editor"
    ],
-   "lokalita": "Praha – Vinohrady",
+   "lokalita": "Praha-Vinohrady",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Editor/ka sociálních sítí Radia Wave",
-   "url": "https://www.jobs.cz/rpd/2001582971/",
+   "url": "https://rozhlas.jobs.cz/pd/7863c9c9-3ceb-4a92-b5a0-c8754323ed59?originJobAdUuid=7863c9c9-3ceb-4a92-b5a0-c8754323ed59&rps=2233",
    "zdroj": "Jobs.cz",
    "zdroje": [
     "Jobs.cz"
@@ -294,12 +294,12 @@
    "kategorie": [
     "Obsahový specialista"
    ],
-   "lokalita": "Praha – Dejvice",
+   "lokalita": "Praha-Dejvice",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Social Media Content Specialist",
-   "url": "https://www.jobs.cz/rpd/2001597027/",
+   "url": "https://beta.jobs.cz/nabidka/7e983198-3397-4618-8289-1b15b6ad0734/",
    "zdroj": "Jobs.cz",
    "zdroje": [
     "Jobs.cz"
@@ -311,12 +311,12 @@
    "kategorie": [
     "Mediální poradce / expert"
    ],
-   "lokalita": "Praha – Nusle",
+   "lokalita": "Praha-Nusle",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Digital Media Consultant (HPP neurčitá)",
-   "url": "https://www.jobs.cz/rpd/2001148915/",
+   "url": "https://beta.jobs.cz/nabidka/87a475c2-64d0-4db4-9553-264b54bf5138/",
    "zdroj": "Jobs.cz",
    "zdroje": [
     "Jobs.cz"
@@ -331,10 +331,10 @@
    ],
    "lokalita": "Praha",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Hlavní editor všeobecného zpravodajství pro Novinky.cz",
-   "url": "https://www.jobs.cz/rpd/2001380839/",
+   "url": "https://beta.jobs.cz/firma/rtbg20-seznam-cz-a-s/nabidka/8cce92c4-601d-44ab-89b0-186824bd634b/",
    "zdroj": "Jobs.cz",
    "zdroje": [
     "Jobs.cz"
@@ -348,7 +348,7 @@
    ],
    "lokalita": "Praha",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Public Affairs & Advocacy specialist",
    "url": "https://www.prace.cz/nabidka/75119c82-aec9-4ab4-9339-ae845f43df7d/",
@@ -359,7 +359,7 @@
    ]
   },
   "alma:b57612ef-138c-4e33-a72b-54544d47c59e": {
-   "aktivni": true,
+   "aktivni": false,
    "firma": "TETA drogerie (Solvent ČR s.r.o.)",
    "kategorie": [
     "Obsahový specialista"
@@ -382,12 +382,12 @@
    "kategorie": [
     "Obsahový specialista"
    ],
-   "lokalita": "Praha – Hostivař",
+   "lokalita": "Praha-Hostivař",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "E-COMMERCE CONTENT SPECIALIST",
-   "url": "https://www.jobs.cz/rpd/2001551978/",
+   "url": "https://beta.jobs.cz/nabidka/b840d590-e3e6-4247-a995-44a3466d3cdf/",
    "zdroj": "Jobs.cz",
    "zdroje": [
     "Jobs.cz"
@@ -402,7 +402,7 @@
    ],
    "lokalita": "Praha-Smíchov",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Editor/ka zpravodajství pro iDNES.cz",
    "url": "https://mafra.jobs.cz/pd/2000160935?originJobAdUuid=34da5e9d-0ae3-47c7-8d87-a52a01b7168f&rps=2077",
@@ -418,12 +418,12 @@
    "kategorie": [
     "Redaktor"
    ],
-   "lokalita": "Praha – Holešovice",
+   "lokalita": "Praha-Holešovice",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "VEDOUCÍ REDAKTOR/KA zdravotnické redakce",
-   "url": "https://www.jobs.cz/rpd/2001474017/",
+   "url": "https://beta.jobs.cz/nabidka/d40bc70d-0a22-4fec-8fca-38301d05ce79/",
    "zdroj": "Jobs.cz",
    "zdroje": [
     "Jobs.cz"
@@ -437,7 +437,7 @@
    ],
    "lokalita": "Praha, Česko",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Content Specialist",
    "url": "https://www.startupjobs.cz/nabidka/109861/content-specialist",
@@ -454,12 +454,12 @@
    "kategorie": [
     "Editor"
    ],
-   "lokalita": "Praha – Strašnice",
+   "lokalita": "Praha-Strašnice",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Editor on-line redakce CNN Prima NEWS",
-   "url": "https://www.jobs.cz/rpd/2001588262/",
+   "url": "https://beta.jobs.cz/firma/jca7hj-tv-prima/nabidka/f3b7a62f-0315-4977-9487-610fe2df0031/",
    "zdroj": "Jobs.cz",
    "zdroje": [
     "Jobs.cz"
@@ -473,7 +473,7 @@
    ],
    "lokalita": "Praha",
    "mzda": "od 57000 Kč",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "popis": "DS 2023/400521 Kontaktovat mailem Předchozí zkušenosti ze stejné pozice výhodou Znalost anglického a korejského jazyka výhodou",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Customer Experience Agent / Agent pro zákaznické služby",
@@ -491,7 +491,7 @@
    ],
    "lokalita": "Praha",
    "mzda": "od 22400 Kč",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "popis": "Alena Kolářová, tel.: 728639757, e-mail: alena.kolarova.gcs@gmail.com Znalost práce s grafickými editory (např. Canva, Photoshop) výhodou, orientace v online marketingu, samostatnost, kreativita.",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Specialista online marketingu",
@@ -509,7 +509,7 @@
    ],
    "lokalita": "Praha",
    "mzda": "od 90000 Kč",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "popis": "Kontakt: Mejtský Miroslav, tel.: 604298953, e-mail: hlasenkavolnehomista@gmail.com Ukrajinština na úrovni rodilý mluvčí. Bakalářské vzdělání. Zájemci nechť zašlou svůj strukturovaný životopis a motivační dopis e-mailem na adresu hlasenkavolnehomista@gmail.com",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Technical Writer (M/Ž)",
@@ -527,7 +527,7 @@
    ],
    "lokalita": "Praha",
    "mzda": "25000–40000 Kč",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "popis": "Požadujeme vynikající znalost českého jazyka, příp. slovenského jazyka, znalost dalších jazyků vítána, psaní všemi deseti, komunikativnost, smysl pro detail, aktivní přístup k práci. Poznámka ke mzdě: Mzda je složená ze základní mzdy a z motivační složky (dle kvantity a kvality odvedené práce). 5 týdnů dovolené, příspěvek na stravu",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Šéfredaktor/ka",
@@ -545,7 +545,7 @@
    ],
    "lokalita": "Praha",
    "mzda": "25000–35000 Kč",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "popis": "Požadujeme vynikající znalost českého jazyka, příp. slovenského jazyka, znalost dalších jazyků vítána, psaní všemi deseti, komunikativnost, smysl pro detail, aktivní přístup k práci. Poznámka ke mzdě: Mzda je složená ze základní mzdy a z motivační složky (dle kvantity a kvality odvedené práce). Zaměstnanecké výhody 5 týdnů dovolené, příspěvek na stravu.",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "redaktor/ka",
@@ -563,7 +563,7 @@
    ],
    "lokalita": "Praha",
    "mzda": "od 35000 Kč",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "popis": "Angličtina na komunikativní úrovni bez nutnosti certifikátu; zájemci o pozici hlaste se, prosím, přes firemní portál https://www.novartis.com/careers/career-search",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Specialisté pro styk s veřejností",
@@ -581,7 +581,7 @@
    ],
    "lokalita": "Praha",
    "mzda": "50000–70000 Kč",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "popis": "- Zkušenosti z agentury a tvorby komunikačních konceptů pro print, digitál i sociální sítě - Schopnost efektivně spolupracovat s art directory, stratégy a account týmy - Silné konceptuální myšlení a výbornou práci s jazykem - Profesionální úroveň angličtiny (C1) 20 dní dovolené, stravenky, 10 dní extra volno, 5x Rest Days, parkování zdarma, příspěvek na Multisport kartu, dog-friendly office, vzděl",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Senior Copywriter",
@@ -616,7 +616,7 @@
    ],
    "lokalita": "Praha, Česko",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Media Consultant - Senior/Medior",
    "url": "https://www.startupjobs.cz/nabidka/107889/media-consultant-senior-medior",
@@ -633,7 +633,7 @@
    ],
    "lokalita": "Praha, Česko",
    "mzda": "5000000–6000000 CZK",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Social media & content specialist",
    "url": "https://www.startupjobs.cz/nabidka/109581/social-media-content-specialist",
@@ -650,7 +650,7 @@
    ],
    "lokalita": "Praha, Česko",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Content Creator and Social Media Specialist | Business & Lifestyle (full-time, Praha)",
    "url": "https://www.startupjobs.cz/nabidka/109853/content-creator-and-social-media-specialist-business-lifestyle-full-time-praha",
@@ -667,7 +667,7 @@
    ],
    "lokalita": "Praha 5, Česko",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Marketing/PR specialist",
    "url": "https://www.startupjobs.cz/nabidka/110027/marketing-pr-specialist",
@@ -684,7 +684,7 @@
    ],
    "lokalita": "Praha, Česko",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Creative Content Specialist",
    "url": "https://www.startupjobs.cz/nabidka/110101/creative-content-specialist",
@@ -701,7 +701,7 @@
    ],
    "lokalita": "Praha, Česko",
    "mzda": "",
-   "naposledy": "2026-12-22T12:43:49+00:00",
+   "naposledy": "2026-12-22T21:58:53+00:00",
    "poprve": "2026-12-18T14:58:49+00:00",
    "titul": "Senior Content Manager",
    "url": "https://www.startupjobs.cz/nabidka/110133/senior-content-manager",
@@ -714,19 +714,19 @@
  "zdroje": {
   "Jobs.cz": {
    "ok": true,
-   "prohledano": 75,
-   "sekund": 19,
-   "vybrano": 25
+   "prohledano": 50,
+   "sekund": 18,
+   "vybrano": 21
   },
   "Prace.cz": {
    "ok": true,
-   "prohledano": 21,
-   "sekund": 11,
-   "vybrano": 12
+   "prohledano": 20,
+   "sekund": 12,
+   "vybrano": 11
   },
   "StartupJobs": {
    "ok": true,
-   "prohledano": 336,
+   "prohledano": 341,
    "sekund": 4,
    "vybrano": 7
   },
